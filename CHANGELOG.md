@@ -10,6 +10,9 @@ and this project adheres to
 
 ### Changed
 
+- **Bump go-gui v0.101.0 to v0.102.0, go-charts v0.37.0 to v0.38.0 and go-map
+  v0.35.0 to v0.36.0.** Dependency update.
+
 - **Bump go-gui v0.99.1 to v0.100.0, go-glyph v1.29.2 to v1.29.3, go-charts
   v0.34.0 to v0.35.0 and go-map v0.32.0 to v0.33.0.** Dependency update.
 

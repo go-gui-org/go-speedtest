@@ -3,10 +3,10 @@ module github.com/go-gui-org/go-speedtest
 go 1.26.4
 
 require (
-	github.com/go-gui-org/go-charts v0.37.0
+	github.com/go-gui-org/go-charts v0.38.0
 	github.com/go-gui-org/go-glyph v1.31.0
-	github.com/go-gui-org/go-gui v0.101.0
-	github.com/go-gui-org/go-map v0.35.0
+	github.com/go-gui-org/go-gui v0.102.0
+	github.com/go-gui-org/go-map v0.36.0
 )
 
 require (
