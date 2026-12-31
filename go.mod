@@ -3,15 +3,13 @@ module github.com/go-gui-org/go-speedtest
 go 1.26.4
 
 require (
-	github.com/go-gui-org/go-charts v0.38.0
-	github.com/go-gui-org/go-glyph v1.31.0
-	github.com/go-gui-org/go-gui v0.102.0
-	github.com/go-gui-org/go-map v0.36.0
+	github.com/go-gui-org/go-charts v0.39.0
+	github.com/go-gui-org/go-glyph v1.33.0
+	github.com/go-gui-org/go-gui v0.103.0
+	github.com/go-gui-org/go-map v0.37.0
 )
 
 require (
-	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
-	github.com/dlclark/regexp2/v2 v2.15.1 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
 	github.com/go-pdf/fpdf v0.9.0 // indirect
 	github.com/go-text/typesetting v0.3.5 // indirect
